@@ -1,0 +1,32 @@
+C51 COMPILER V9.54   REVIEW                                                                12/28/2025 09:13:34 PAGE 1   
+
+
+C51 COMPILER V9.54, COMPILATION OF MODULE REVIEW
+OBJECT MODULE PLACED IN .\Objects\review.obj
+COMPILER INVOKED BY: D:\keil\C51\BIN\C51.EXE review.c OPTIMIZE(8,SPEED) BROWSE DEBUG OBJECTEXTEND PRINT(.\Listings\revie
+                    -w.lst) TABS(2) OBJECT(.\Objects\review.obj)
+
+line level    source
+
+   1          #include <REGX52.H>
+   2          void main()
+   3          {
+   4   1        while(1)
+   5   1        {
+   6   2        P2=0x01;
+   7   2        }
+   8   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =      5    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)
